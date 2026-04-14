@@ -1,0 +1,8 @@
+{
+  "name": "marpit-project",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@marp-team/marpit": "^3.2.1"
+  }
+}
